@@ -150,3 +150,6 @@ func TestLetStatements(t *testing.T) {
 | [architecture.md](architecture.md) | 各レイヤーの詳細設計 |
 | [language-spec.md](language-spec.md) | 実装する言語の文法と意味論 |
 | [development.md](development.md) | このファイル（開発ガイド） |
+| [what-is-interpreter.md](what-is-interpreter.md) | インタプリタ入門ガイド（ゼロから理解する） |
+| [implementation-status.md](implementation-status.md) | 各パッケージの詳細な実装状況と次のステップ |
+| [go-for-interpreters.md](go-for-interpreters.md) | Go でインタプリタを作るメリット・デメリット・他言語比較 |
